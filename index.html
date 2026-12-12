@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Примеры сайтов</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Manrope, system-ui, sans-serif; background: #f4f1ec; color: #1d1b18; }
+  main { max-width: 880px; margin: 0 auto; padding: 64px 20px 48px; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; margin: 0 0 12px; letter-spacing: -0.02em; }
+  p.lead { font-size: 1.1rem; color: #5a554d; margin: 0 0 40px; max-width: 560px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  a.card { display: block; text-decoration: none; color: inherit; background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #e6e0d6; transition: transform .15s, box-shadow .15s; }
+  a.card:hover, a.card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+  a.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .body { padding: 16px 18px 20px; }
+  .body h2 { margin: 0 0 6px; font-size: 1.25rem; }
+  .body p { margin: 0; color: #5a554d; font-size: .95rem; }
+  footer { margin-top: 48px; color: #8a847a; font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Примеры сайтов</h1>
+  <p class="lead">Три демо-сайта для малого бизнеса. Каждый работает на телефоне и компьютере и открывается за пару секунд.</p>
+  <div class="grid">
+    <a class="card" href="anor/"><img src="anor/img/cap.webp" alt="Кофейня Анор"><div class="body"><h2>Кофейня «Анор»</h2><p>Меню с ценами, бронь столика, адрес и часы работы.</p></div></a>
+    <a class="card" href="garage41/"><img src="garage41/img/shop.webp" alt="Автосервис Гараж 41"><div class="body"><h2>Автосервис «Гараж 41»</h2><p>Услуги и цены, запись на удобное время, как добраться.</p></div></a>
+    <a class="card" href="lezvie/"><img src="lezvie/img/fade.webp" alt="Барбершоп Лезвие"><div class="body"><h2>Барбершоп «Лезвие»</h2><p>Мастера, прайс на стрижки, онлайн-запись.</p></div></a>
+  </div>
+  <footer>Все названия, адреса, телефоны и цены вымышлены. Фото: Pexels.</footer>
+</main>
+</body>
+</html>

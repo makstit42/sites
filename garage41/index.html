@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автосервис Гараж 41</title>
+<meta name="description" content="Гараж 41 в Ташкенте: диагностика, ТО и ремонт со сметой до начала работ. Онлайн-запись на сервис.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="mark" href="#main" aria-label="Гараж 41, на главную">Гараж <b>41</b></a>
+    <ul>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#how">Как проходит ремонт</a></li>
+      <li><a href="#visit">Адрес</a></li>
+      <li><a class="btn" href="#book">Записаться</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="copy">
+        <h1 id="hero-title">Ремонт, где видно каждую строку счёта</h1>
+        <p class="lead">Автосервис в Ташкенте: диагностика, ТО и ремонт с ценой до начала работ.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#book">Записаться на сервис</a>
+          <a class="btn" href="#prices">Цены на работы</a>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <div class="sheet__head">
+          <h2>Заказ-наряд, пример</h2>
+          <span>№ 0417</span>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Работа и запчасти</th><th scope="col" class="num">Сум</th></tr></thead>
+          <tbody>
+            <tr><td>Компьютерная диагностика</td><td class="num">120 000</td></tr>
+            <tr><td>Замена передних колодок<small>работа, 1 час</small></td><td class="num">180 000</td></tr>
+            <tr><td>Колодки передние<small>запчасть, оригинал</small></td><td class="num">420 000</td></tr>
+            <tr><td>Замена масла и фильтра</td><td class="num">90 000</td></tr>
+            <tr><td>Масло 5W-30, 4 литра</td><td class="num">360 000</td></tr>
+          </tbody>
+          <tfoot><tr><td>Итого</td><td class="num">1 170 000</td></tr></tfoot>
+        </table>
+        <p>Смету присылаем в Telegram до начала работ.</p>
+      </div>
+    </div>
+  </section>
+
+  <figure class="shopshot container">
+    <img src="img/shop.webp" alt="Машина на подъёмнике в светлом чистом боксе" width="1600" height="700" decoding="async">
+  </figure>
+
+  <section class="section" id="prices" aria-labelledby="prices-title">
+    <div class="container">
+      <div class="headsplit">
+        <h2 id="prices-title">Цены на частые работы</h2>
+        <p>Стоимость работы без запчастей. Точную сумму называем после диагностики.</p>
+      </div>
+      <div data-switch>
+        <div class="seg" role="tablist" aria-label="Тип машины">
+          <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Седан</button>
+          <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Кроссовер</button>
+        </div>
+        <div class="panel prices" role="tabpanel" id="p1" aria-labelledby="t1">
+          <h3>Седан</h3>
+          <table>
+            <thead><tr><th scope="col">Работа</th><th scope="col" class="time">Время</th><th scope="col" class="num">Сум</th></tr></thead>
+            <tbody>
+              <tr><td>Компьютерная диагностика</td><td class="time">20 минут</td><td class="num">120 000</td></tr>
+              <tr><td>Замена масла и фильтра</td><td class="time">30 минут</td><td class="num">90 000</td></tr>
+              <tr><td>Замена передних колодок</td><td class="time">1 час</td><td class="num">180 000</td></tr>
+              <tr><td>Развал-схождение</td><td class="time">40 минут</td><td class="num">150 000</td></tr>
+              <tr><td>Замена ремня ГРМ</td><td class="time">3 часа</td><td class="num">650 000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel prices" role="tabpanel" id="p2" aria-labelledby="t2">
+          <h3>Кроссовер</h3>
+          <table>
+            <thead><tr><th scope="col">Работа</th><th scope="col" class="time">Время</th><th scope="col" class="num">Сум</th></tr></thead>
+            <tbody>
+              <tr><td>Компьютерная диагностика</td><td class="time">20 минут</td><td class="num">120 000</td></tr>
+              <tr><td>Замена масла и фильтра</td><td class="time">40 минут</td><td class="num">110 000</td></tr>
+              <tr><td>Замена передних колодок</td><td class="time">1 час</td><td class="num">220 000</td></tr>
+              <tr><td>Развал-схождение</td><td class="time">50 минут</td><td class="num">180 000</td></tr>
+              <tr><td>Замена ремня ГРМ</td><td class="time">4 часа</td><td class="num">800 000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="well" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="headsplit">
+        <h2 id="how-title">Как проходит ремонт</h2>
+        <p>Без вашего согласия мы не меняем ни одной детали.</p>
+      </div>
+      <ol class="steps">
+        <li><img src="img/step1.webp" alt="Бокс с машинами в работе" width="800" height="600" loading="lazy" decoding="async"><h3>Запись</h3><p>Выбираете окно на сайте или звоните.</p></li>
+        <li><img src="img/step2.webp" alt="Мастер с диагностическим сканером" width="800" height="600" loading="lazy" decoding="async"><h3>Диагностика</h3><p>Мастер смотрит машину при вас, около двадцати минут.</p></li>
+        <li><img src="img/step3.webp" alt="Двигатель во время проверки" width="800" height="600" loading="lazy" decoding="async"><h3>Смета</h3><p>Каждая строка с ценой приходит в Telegram. Вы отвечаете «да» или «нет».</p></li>
+        <li><img src="img/step4.webp" alt="Ключи от машины передают владельцу" width="800" height="600" loading="lazy" decoding="async"><h3>Выдача</h3><p>Забираете машину и старые детали, если они вам нужны.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band-ink" id="slots" aria-labelledby="slots-title">
+    <div class="container">
+      <div class="headsplit">
+        <h2 id="slots-title">Свободные окна на неделе</h2>
+        <p>Выберите время, и оно попадёт в форму записи.</p>
+      </div>
+      <ul class="week">
+        <li><h3>Понедельник</h3><div class="slots"><button class="slot" type="button" data-slot-time="Понедельник, 10:00" aria-pressed="false">10:00</button><button class="slot" type="button" data-slot-time="Понедельник, 14:30" aria-pressed="false">14:30</button></div></li>
+        <li><h3>Вторник</h3><div class="slots"><button class="slot" type="button" data-slot-time="Вторник, 9:00" aria-pressed="false">9:00</button><button class="slot" type="button" data-slot-time="Вторник, 16:00" aria-pressed="false">16:00</button></div></li>
+        <li><h3>Среда</h3><div class="slots"><button class="slot" type="button" data-slot-time="Среда, 11:30" aria-pressed="false">11:30</button></div></li>
+        <li><h3>Четверг</h3><div class="slots"><button class="slot" type="button" data-slot-time="Четверг, 9:00" aria-pressed="false">9:00</button><button class="slot" type="button" data-slot-time="Четверг, 13:00" aria-pressed="false">13:00</button><button class="slot" type="button" data-slot-time="Четверг, 17:30" aria-pressed="false">17:30</button></div></li>
+        <li><h3>Пятница</h3><div class="slots"><button class="slot" type="button" data-slot-time="Пятница, 15:00" aria-pressed="false">15:00</button></div></li>
+        <li><h3>Суббота</h3><p class="none">Всё занято</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="visit" aria-labelledby="visit-title">
+    <div class="container visit">
+      <h2 id="visit-title">Где мы</h2>
+      <dl class="facts">
+        <div><dt>Адрес</dt><dd>Ташкент, улица Примерная, 41, бокс 3</dd></div>
+        <div><dt>Часы</dt><dd>С 9:00 до 20:00, воскресенье выходной</dd></div>
+        <div><dt>Телефон и Telegram</dt><dd><a href="tel:+998000000041">+998 00 000-00-41</a></dd></div>
+        <div><dt>Что взять с собой</dt><dd>Техпаспорт и ключ от секреток на колёсах</dd></div>
+      </dl>
+      <figure class="visit__photo"><img src="img/visit.webp" alt="Две машины в боксе, мастера за работой" width="1000" height="750" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-title">
+    <div class="container">
+      <h2 id="book-title">Записаться на сервис</h2>
+      <div class="formsheet">
+        <form data-endpoint="" novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required>
+          </div>
+          <div class="field">
+            <label for="car">Марка и модель</label>
+            <input id="car" name="car" type="text" autocomplete="off" placeholder="Например, Chevrolet Cobalt">
+          </div>
+          <div class="field">
+            <label for="job">Что нужно сделать</label>
+            <select id="job" name="job">
+              <option>Диагностика</option>
+              <option>ТО и замена масла</option>
+              <option>Тормоза</option>
+              <option>Подвеска</option>
+              <option>Другое, расскажу по телефону</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="when">Окно</label>
+            <output id="when">Выберите время выше</output>
+          </div>
+          <div class="formfoot">
+            <button class="btn btn--primary" type="submit">Записаться</button>
+            <p class="help" id="book-help" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="bar" role="region" aria-label="Быстрая запись">
+  <div class="container">
+    <p>Ближайшее окно: <b id="bar-when">понедельник, 10:00</b></p>
+    <a class="btn" href="#slots">Выбрать время</a>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="container">
+    <p class="say">Сначала цена, потом ключи.</p>
+    <ul>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#how">Как проходит ремонт</a></li>
+      <li><a href="#slots">Свободные окна</a></li>
+      <li><a href="#visit">Адрес</a></li>
+    </ul>
+    <small>Демо-проект: автосервис, адрес, телефон и цены вымышлены. Фото: Pexels.</small>
+  </div>
+</footer>
+
+<script>
+{
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const show = (t) => {
+    tabs.forEach((x) => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on);
+      x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const n = tabs[(i + d + tabs.length) % tabs.length];
+      n.focus(); show(n);
+    });
+  });
+  show(tabs[0]);
+
+  let chosen = '';
+  const when = document.getElementById('when');
+  const barWhen = document.getElementById('bar-when');
+  document.querySelectorAll('[data-slot-time]').forEach((b) => b.addEventListener('click', () => {
+    chosen = b.dataset.slotTime;
+    document.querySelectorAll('[data-slot-time]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    when.textContent = chosen;
+    barWhen.textContent = chosen.toLowerCase();
+  }));
+
+  const form = document.querySelector('form[data-endpoint]');
+  const help = document.getElementById('book-help');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const req = [...form.querySelectorAll('input[required]')];
+    req.forEach((i) => i.toggleAttribute('aria-invalid', !i.value.trim()));
+    const bad = req.find((i) => !i.value.trim());
+    if (bad) { bad.setAttribute('aria-describedby', 'book-help'); help.textContent = 'Укажите имя и телефон, чтобы мастер мог перезвонить.'; bad.focus(); return; }
+    if (!chosen) { help.textContent = 'Выберите окно в расписании выше.'; return; }
+    help.textContent = 'Это демо-сайт: заявка никуда не отправлена.';
+  });
+}
+</script>
+</body>
+</html>

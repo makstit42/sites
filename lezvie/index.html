@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Барбершоп Лезвие</title>
+<meta name="description" content="Барбершоп Лезвие в Ташкенте: мужские стрижки, борода и бритьё опасной бритвой. Запись к мастеру онлайн.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav">
+  <div class="container">
+    <a class="mark" href="#main" aria-label="Лезвие, на главную">Лезвие</a>
+    <ul>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#masters">Мастера</a></li>
+      <li><a href="#hours">Адрес</a></li>
+      <li><a class="btn btn--secondary" href="#book">Записаться</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <h1 class="display" id="hero-title"><span>Коротко</span><span>и <span class="hot">чётко</span>.</span></h1>
+        <p class="lead">Барбершоп в Ташкенте: мужские стрижки, борода и бритьё опасной бритвой.</p>
+      </div>
+
+      <div class="counter">
+        <h2>Сегодня свободно</h2>
+        <fieldset>
+          <legend>Мастер</legend>
+          <div class="chips">
+            <input type="radio" name="m" id="m0" value="any" checked><label for="m0">Любой</label>
+            <input type="radio" name="m" id="m1" value="timur"><label for="m1">Тимур</label>
+            <input type="radio" name="m" id="m2" value="aziz"><label for="m2">Азиз</label>
+            <input type="radio" name="m" id="m3" value="ruslan"><label for="m3">Руслан</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Время</legend>
+          <div class="chips times">
+            <input type="radio" name="t" id="h1" value="12:00"><label for="h1">12:00</label>
+            <input type="radio" name="t" id="h2" value="13:30"><label for="h2">13:30</label>
+            <input type="radio" name="t" id="h3" value="15:00" checked><label for="h3">15:00</label>
+            <input type="radio" name="t" id="h4" value="16:30"><label for="h4">16:30</label>
+            <input type="radio" name="t" id="h5" value="18:00"><label for="h5">18:00</label>
+            <input type="radio" name="t" id="h6" value="19:30"><label for="h6">19:30</label>
+          </div>
+        </fieldset>
+        <a class="btn btn--primary" href="#book" id="go">Записаться на 15:00</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices" aria-labelledby="prices-title">
+    <div class="container">
+      <div class="headrow">
+        <h2 id="prices-title">Стрижки и цены</h2>
+        <p>Мытьё головы и укладка входят в каждую стрижку.</p>
+      </div>
+      <ol class="record">
+        <li><h3>Мужская стрижка</h3><p>Ножницы и машинка, около часа</p><span class="price">120 000</span></li>
+        <li><h3>Фейд</h3><p>Плавный переход от кожи</p><span class="price">140 000</span></li>
+        <li><h3>Борода</h3><p>Форма, контур, горячее полотенце</p><span class="price">70 000</span></li>
+        <li><h3>Бритьё опасной бритвой</h3><p>Голова или лицо</p><span class="price">90 000</span></li>
+        <li><h3>Стрижка и борода</h3><p>Всё сразу, полтора часа</p><span class="price">170 000</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <div class="headrow">
+        <h2 id="work-title">Как это выглядит</h2>
+        <p>Фейд, борода и чистый затылок.</p>
+      </div>
+      <ul class="works">
+        <li><figure><img src="img/fade.webp" alt="Мастер делает фейд машинкой и расчёской" width="800" height="1000" loading="lazy" decoding="async"><figcaption>Фейд</figcaption></figure></li>
+        <li><figure><img src="img/beard.webp" alt="Бритьё бороды опасной бритвой" width="800" height="1000" loading="lazy" decoding="async"><figcaption>Борода</figcaption></figure></li>
+        <li><figure><img src="img/neck.webp" alt="Окантовка затылка машинкой" width="800" height="1000" loading="lazy" decoding="async"><figcaption>Окантовка</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="masters" aria-labelledby="masters-title" >
+    <div class="container">
+      <div class="headrow">
+        <h2 id="masters-title">Три мастера</h2>
+        <p>Выберите своего, и он запомнит, как вы стрижётесь.</p>
+      </div>
+      <ul class="masters">
+        <li><img src="img/timur.webp" alt="Мастер Тимур" width="600" height="750" loading="lazy" decoding="async"><h3>Тимур</h3><p>Фейды и короткие стрижки</p><a class="btn btn--secondary" href="#main" data-master="timur">Выбрать</a></li>
+        <li><img src="img/aziz.webp" alt="Мастер Азиз" width="600" height="750" loading="lazy" decoding="async"><h3>Азиз</h3><p>Борода и бритьё опасной бритвой</p><a class="btn btn--secondary" href="#main" data-master="aziz">Выбрать</a></li>
+        <li><img src="img/ruslan.webp" alt="Мастер Руслан" width="600" height="750" loading="lazy" decoding="async"><h3>Руслан</h3><p>Длинные стрижки и укладка</p><a class="btn btn--secondary" href="#main" data-master="ruslan">Выбрать</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="poster" id="hours" aria-labelledby="hours-title">
+    <div class="container">
+      <h2 class="visually-hidden" id="hours-title">Часы и адрес</h2>
+      <p class="line" aria-label="Работаем с 10 до 22, каждый день"><span>С 10 до 22</span><span>каждый день</span></p>
+      <dl>
+        <div><dt>Адрес</dt><dd>Ташкент, улица Примерная, 7, цокольный этаж</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+998000000007">+998 00 000-00-07</a></dd></div>
+        <div><dt>Без записи</dt><dd>Заходите, если есть свободное кресло</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pledge" id="book" aria-labelledby="book-title">
+    <div class="container">
+      <h2 id="book-title">Запись</h2>
+      <form data-endpoint="" novalidate>
+        <p class="say">Я, <label class="visually-hidden" for="name">Ваше имя</label><input id="name" name="name" type="text" autocomplete="given-name" placeholder="имя" required>, приду <span id="who">к любому мастеру</span> в <span id="when" class="num">15:00</span>.</p>
+        <div class="side">
+          <label for="phone">Телефон для подтверждения</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required>
+          <button class="btn btn--ground" type="submit">Записаться</button>
+          <p class="help" id="book-help" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="big" aria-hidden="true"><span>Лезвие</span></p>
+    <ul>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#masters">Мастера</a></li>
+      <li><a href="#hours">Часы и адрес</a></li>
+      <li><a href="#book">Запись</a></li>
+    </ul>
+    <small>Демо-проект: барбершоп, мастера, адрес, телефон и цены вымышлены. Фото: Pexels.</small>
+  </div>
+</footer>
+
+<script>
+{
+  const busy = { any: [], timur: ['12:00', '18:00'], aziz: ['13:30', '15:00'], ruslan: ['16:30', '19:30'] };
+  const dat = { any: 'к любому мастеру', timur: 'к Тимуру', aziz: 'к Азизу', ruslan: 'к Руслану' };
+  const go = document.getElementById('go');
+  const who = document.getElementById('who');
+  const when = document.getElementById('when');
+  const masters = [...document.querySelectorAll('input[name="m"]')];
+  const times = [...document.querySelectorAll('input[name="t"]')];
+
+  const sync = () => {
+    const m = masters.find((x) => x.checked).value;
+    times.forEach((t) => { t.disabled = busy[m].includes(t.value); });
+    let t = times.find((x) => x.checked && !x.disabled);
+    if (!t) { t = times.find((x) => !x.disabled); t.checked = true; }
+    go.textContent = 'Записаться на ' + t.value;
+    who.textContent = dat[m];
+    when.textContent = t.value;
+  };
+  [...masters, ...times].forEach((i) => i.addEventListener('change', sync));
+  document.querySelectorAll('[data-master]').forEach((a) => a.addEventListener('click', () => {
+    const r = masters.find((x) => x.value === a.dataset.master);
+    r.checked = true; sync();
+  }));
+  sync();
+
+  const form = document.querySelector('form[data-endpoint]');
+  const help = document.getElementById('book-help');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const req = [...form.querySelectorAll('input[required]')];
+    req.forEach((i) => i.toggleAttribute('aria-invalid', !i.value.trim()));
+    const bad = req.find((i) => !i.value.trim());
+    if (bad) { bad.setAttribute('aria-describedby', 'book-help'); help.textContent = 'Впишите имя и телефон, чтобы мастер подтвердил запись.'; bad.focus(); return; }
+    help.textContent = 'Это демо-сайт: запись никуда не отправлена.';
+  });
+}
+</script>
+</body>
+</html>

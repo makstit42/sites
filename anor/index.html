@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кофейня Анор</title>
+<meta name="description" content="Кофейня Анор в Ташкенте: завтраки весь день, выпечка из тандыра, заказ с собой и бронь столика.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav">
+  <div class="container nav__bar">
+    <a class="mark" href="#main" aria-label="Анор, на главную"><svg class="mark__ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M12 6l2 3 2-3 2 3 2-3v4" class="i-line"/><circle cx="16" cy="19" r="10" class="i-line"/><path d="M11 19a5 5 0 0 0 5 5" class="i-line"/></svg><span>Анор</span></a>
+    <div class="mode" role="radiogroup" aria-label="Где будете есть">
+      <button type="button" role="radio" aria-checked="true" data-mode="here">В зале</button>
+      <button type="button" role="radio" aria-checked="false" data-mode="away" tabindex="-1">С собой</button>
+    </div>
+    <a class="addr" href="#find"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z" class="i-line"/><circle cx="12" cy="10" r="2.2" class="i-line"/></svg><span>Улица Примерная, 12</span></a>
+    <a class="pill pill--fill nav__menu" href="#menu">Меню</a>
+    <button class="pill pill--line" type="button" data-open-cart aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span>Заказ</span><span class="count" data-count hidden>0</span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <h1 id="hero-title">Завтраки весь день, во дворе под гранатом</h1>
+      <p class="lead">Свой хлеб из тандыра, сырники с каймаком и кофе на ташкентской обжарке.</p>
+      <ul class="cats">
+        <li><a class="cat" href="#menu" data-filter="breakfast"><span class="cat__pic"><img src="img/syr.webp" alt="" width="640" height="640" decoding="async"></span><span class="cat__name">Завтраки</span></a></li>
+        <li><a class="cat" href="#menu" data-filter="bakery"><span class="cat__pic"><img src="img/non.webp" alt="" width="640" height="640" decoding="async"></span><span class="cat__name">Выпечка</span></a></li>
+        <li><a class="cat" href="#menu" data-filter="lunch"><span class="cat__pic"><img src="img/plv.webp" alt="" width="640" height="640" decoding="async"></span><span class="cat__name">Обед</span></a></li>
+        <li><a class="cat" href="#menu" data-filter="dessert"><span class="cat__pic"><img src="img/med.webp" alt="" width="640" height="640" decoding="async"></span><span class="cat__name">Десерты</span></a></li>
+        <li><a class="cat" href="#menu" data-filter="drinks"><span class="cat__pic"><img src="img/cap.webp" alt="" width="640" height="640" decoding="async"></span><span class="cat__name">Кофе и чай</span></a></li>
+      </ul>
+      <a class="underline" href="#menu">К меню</a>
+    </div>
+  </section>
+
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <h2 id="menu-title" class="center">Рекомендуем</h2>
+      <div class="chips" role="group" aria-label="Разделы меню">
+        <button type="button" aria-pressed="true" data-chip="all">Всё</button>
+        <button type="button" aria-pressed="false" data-chip="breakfast">Завтраки</button>
+        <button type="button" aria-pressed="false" data-chip="bakery">Выпечка</button>
+        <button type="button" aria-pressed="false" data-chip="lunch">Обед</button>
+        <button type="button" aria-pressed="false" data-chip="dessert">Десерты</button>
+        <button type="button" aria-pressed="false" data-chip="drinks">Кофе и чай</button>
+      </div>
+      <ul class="grid">
+          <li class="dish" data-cat="breakfast">
+            <div class="dish__pic"><img src="img/syr.webp" alt="Сырники с каймаком" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-syr">Сырники с каймаком</h3>
+            <p class="dish__desc">Творог с базара, каймак и черешневое варенье</p>
+            <div class="dish__foot">
+              <p class="price"><b>42 000</b> сум</p>
+              <div class="buy" data-id="syr" data-name="Сырники с каймаком" data-price="42000">
+                <button class="bag" type="button" aria-describedby="n-syr"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Сырники с каймаком">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Сырники с каймаком">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="breakfast">
+            <div class="dish__pic"><img src="img/shk.webp" alt="Шакшука" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-shk">Шакшука</h3>
+            <p class="dish__desc">Два яйца в томатах с перцем, горячая лепёшка</p>
+            <div class="dish__foot">
+              <p class="price"><b>44 000</b> сум</p>
+              <div class="buy" data-id="shk" data-name="Шакшука" data-price="44000">
+                <button class="bag" type="button" aria-describedby="n-shk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Шакшука">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Шакшука">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="breakfast">
+            <div class="dish__pic"><img src="img/avo.webp" alt="Тост с авокадо" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-avo">Тост с авокадо</h3>
+            <p class="dish__desc">Свой хлеб, яйцо пашот, кунжут и зелень</p>
+            <div class="dish__foot">
+              <p class="price"><b>48 000</b> сум</p>
+              <div class="buy" data-id="avo" data-name="Тост с авокадо" data-price="48000">
+                <button class="bag" type="button" aria-describedby="n-avo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Тост с авокадо">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Тост с авокадо">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="breakfast">
+            <div class="dish__pic"><img src="img/gra.webp" alt="Гранола с гранатом" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-gra">Гранола с гранатом</h3>
+            <p class="dish__desc">Йогурт, ореховая гранола, гранат и мята</p>
+            <div class="dish__foot">
+              <p class="price"><b>38 000</b> сум</p>
+              <div class="buy" data-id="gra" data-name="Гранола с гранатом" data-price="38000">
+                <button class="bag" type="button" aria-describedby="n-gra"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Гранола с гранатом">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Гранола с гранатом">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="bakery">
+            <div class="dish__pic"><img src="img/sms.webp" alt="Самса из тандыра" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-sms">Самса из тандыра</h3>
+            <p class="dish__desc">Слоёное тесто, тыква или говядина с луком</p>
+            <div class="dish__foot">
+              <p class="price"><b>16 000</b> сум</p>
+              <div class="buy" data-id="sms" data-name="Самса из тандыра" data-price="16000">
+                <button class="bag" type="button" aria-describedby="n-sms"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Самса из тандыра">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Самса из тандыра">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="bakery">
+            <div class="dish__pic"><img src="img/non.webp" alt="Лепёшка из тандыра" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-non">Лепёшка из тандыра</h3>
+            <p class="dish__desc">Печём с шести утра, пока горячая</p>
+            <div class="dish__foot">
+              <p class="price"><b>8 000</b> сум</p>
+              <div class="buy" data-id="non" data-name="Лепёшка из тандыра" data-price="8000">
+                <button class="bag" type="button" aria-describedby="n-non"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Лепёшка из тандыра">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Лепёшка из тандыра">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="lunch">
+            <div class="dish__pic"><img src="img/sup.webp" alt="Тыквенный суп" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-sup">Тыквенный суп</h3>
+            <p class="dish__desc">Сливки, жареные тыквенные семечки</p>
+            <div class="dish__foot">
+              <p class="price"><b>34 000</b> сум</p>
+              <div class="buy" data-id="sup" data-name="Тыквенный суп" data-price="34000">
+                <button class="bag" type="button" aria-describedby="n-sup"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Тыквенный суп">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Тыквенный суп">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="lunch">
+            <div class="dish__pic"><img src="img/ach.webp" alt="Ачичук с брынзой" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-ach">Ачичук с брынзой</h3>
+            <p class="dish__desc">Томаты, сладкий лук, райхон</p>
+            <div class="dish__foot">
+              <p class="price"><b>30 000</b> сум</p>
+              <div class="buy" data-id="ach" data-name="Ачичук с брынзой" data-price="30000">
+                <button class="bag" type="button" aria-describedby="n-ach"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Ачичук с брынзой">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Ачичук с брынзой">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="lunch">
+            <div class="dish__pic"><img src="img/plv.webp" alt="Плов по пятницам" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-plv">Плов по пятницам</h3>
+            <p class="dish__desc">Девзира, жёлтая морковь, говядина</p>
+            <div class="dish__foot">
+              <p class="price"><b>55 000</b> сум</p>
+              <div class="buy" data-id="plv" data-name="Плов по пятницам" data-price="55000">
+                <button class="bag" type="button" aria-describedby="n-plv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Плов по пятницам">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Плов по пятницам">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="dessert">
+            <div class="dish__pic"><img src="img/med.webp" alt="Медовик" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-med">Медовик</h3>
+            <p class="dish__desc">Тонкие коржи на горном мёде, сметанный крем</p>
+            <div class="dish__foot">
+              <p class="price"><b>36 000</b> сум</p>
+              <div class="buy" data-id="med" data-name="Медовик" data-price="36000">
+                <button class="bag" type="button" aria-describedby="n-med"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Медовик">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Медовик">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="drinks">
+            <div class="dish__pic"><img src="img/cap.webp" alt="Капучино" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-cap">Капучино</h3>
+            <p class="dish__desc">Коровье или овсяное молоко</p>
+            <div class="dish__foot">
+              <p class="price"><b>30 000</b> сум</p>
+              <div class="buy" data-id="cap" data-name="Капучино" data-price="30000">
+                <button class="bag" type="button" aria-describedby="n-cap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Капучино">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Капучино">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="dish" data-cat="drinks">
+            <div class="dish__pic"><img src="img/tea.webp" alt="Чай с райхоном" width="640" height="640" loading="lazy" decoding="async"></div>
+            <h3 class="dish__name" id="n-tea">Чай с райхоном</h3>
+            <p class="dish__desc">Холодный, с лимоном, большой стакан</p>
+            <div class="dish__foot">
+              <p class="price"><b>24 000</b> сум</p>
+              <div class="buy" data-id="tea" data-name="Чай с райхоном" data-price="24000">
+                <button class="bag" type="button" aria-describedby="n-tea"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 12H7z" class="i-line"/><path d="M9 8V7a3 3 0 0 1 6 0v1" class="i-line"/></svg><span class="bag__label">В заказ</span></button>
+                <div class="step" hidden>
+                  <button type="button" data-d="-1" aria-label="Убрать одну: Чай с райхоном">−</button>
+                  <output aria-live="polite">1</output>
+                  <button type="button" data-d="1" aria-label="Добавить ещё: Чай с райхоном">+</button>
+                </div>
+              </div>
+            </div>
+          </li>
+      </ul>
+      <p class="mode-note" data-mode-note>В зале: принесём к столу, хлеб и вода бесплатно.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-label="О хлебе">
+    <div class="container">
+      <p class="say">Хлеб печём с шести утра, поэтому к одиннадцати сырники обычно заканчиваются.</p>
+      <a class="pill pill--fill" href="#book">Взять столик на утро</a>
+    </div>
+  </section>
+
+  <section class="section" id="book" aria-labelledby="book-title">
+    <div class="container book">
+      <h2 id="book-title" class="center">Забронировать столик</h2>
+      <p class="lead center">Держим стол пятнадцать минут. Компании от восьми человек бронируют по телефону.</p>
+      <form class="form" data-endpoint="" novalidate>
+        <fieldset>
+          <legend>Сколько гостей</legend>
+          <div class="pills">
+            <input type="radio" name="guests" id="g2" value="2" checked><label for="g2">2</label>
+            <input type="radio" name="guests" id="g3" value="3"><label for="g3">3</label>
+            <input type="radio" name="guests" id="g4" value="4"><label for="g4">4</label>
+            <input type="radio" name="guests" id="g6" value="6"><label for="g6">от 5</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Свободно сегодня</legend>
+          <div class="pills">
+            <input type="radio" name="time" id="tm1" value="12:30"><label for="tm1">12:30</label>
+            <input type="radio" name="time" id="tm2" value="13:00"><label for="tm2">13:00</label>
+            <input type="radio" name="time" id="tm3" value="15:30"><label for="tm3">15:30</label>
+            <input type="radio" name="time" id="tm4" value="18:00"><label for="tm4">18:00</label>
+          </div>
+        </fieldset>
+        <div class="row">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required>
+          </div>
+        </div>
+        <button class="pill pill--fill pill--wide" type="submit">Забронировать</button>
+        <p class="help" id="book-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="find">
+  <div class="container">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="mark mark--big" href="#main" aria-label="Анор, наверх"><svg class="mark__ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M12 6l2 3 2-3 2 3 2-3v4" class="i-line"/><circle cx="16" cy="19" r="10" class="i-line"/><path d="M11 19a5 5 0 0 0 5 5" class="i-line"/></svg><span>Анор</span></a>
+        <p>Кофейня и пекарня во дворе</p>
+      </div>
+      <details class="foot__col" open>
+        <summary><h2>Навигация</h2></summary>
+        <ul><li><a href="#menu">Меню</a></li><li><a href="#book">Бронь столика</a></li><li><a href="#find">Как нас найти</a></li></ul>
+      </details>
+      <details class="foot__col" open>
+        <summary><h2>Меню</h2></summary>
+        <ul><li><a href="#menu" data-filter="breakfast">Завтраки</a></li><li><a href="#menu" data-filter="bakery">Выпечка</a></li><li><a href="#menu" data-filter="lunch">Обед</a></li><li><a href="#menu" data-filter="dessert">Десерты</a></li><li><a href="#menu" data-filter="drinks">Кофе и чай</a></li></ul>
+      </details>
+      <div class="foot__contact">
+        <h2>Телефон</h2>
+        <p class="phone"><a href="tel:+998000000000">+998 00 000-00-00</a></p>
+        <p class="small">Каждый день с 8:00 до 22:00</p>
+        <h2>Адрес</h2>
+        <p class="small">Ташкент, улица Примерная, 12, вход со двора. Во дворе шесть мест для машин.</p>
+      </div>
+    </div>
+    <div class="foot__base">
+      <small>© 2026 Анор. Фото блюд: Pexels.</small>
+      <small>Демо-проект: кофейня, адрес, телефон и цены вымышлены.</small>
+    </div>
+  </div>
+</footer>
+
+<button class="cartbar" type="button" data-open-cart data-cartbar aria-haspopup="dialog" hidden><span>Заказ</span><b data-bar-total>0 сум</b></button>
+
+<dialog class="sheet" id="cart" aria-labelledby="cart-title">
+  <div class="sheet__head">
+    <h2 id="cart-title">Ваш заказ</h2>
+    <button class="x" type="button" data-close aria-label="Закрыть">×</button>
+  </div>
+  <p class="sheet__mode" data-sheet-mode>В зале: принесём к столу.</p>
+  <ul class="lines" data-lines></ul>
+  <p class="empty" data-empty>Пока пусто. Добавьте что-нибудь из меню.</p>
+  <div class="sheet__foot" data-foot hidden>
+    <p class="total"><span>Итого</span><b data-total>0 сум</b></p>
+    <button class="pill pill--fill pill--wide" type="button" data-checkout>Оформить заказ</button>
+    <p class="help" data-cart-help aria-live="polite"></p>
+  </div>
+</dialog>
+
+<script>
+{
+  const fmt = (n) => n.toLocaleString('ru-RU').replace(/\u00a0|\u202f/g, ' ') + ' сум';
+  const cart = new Map();
+  const count = document.querySelector('[data-count]');
+  const lines = document.querySelector('[data-lines]');
+  const empty = document.querySelector('[data-empty]');
+  const foot = document.querySelector('[data-foot]');
+  const total = document.querySelector('[data-total]');
+  const cartHelp = document.querySelector('[data-cart-help]');
+
+  const render = () => {
+    let n = 0, t = 0;
+    lines.replaceChildren();
+    cart.forEach((v) => {
+      n += v.q; t += v.q * v.price;
+      const li = document.createElement('li');
+      const a = document.createElement('span'); a.textContent = v.name;
+      const b = document.createElement('span'); b.textContent = v.q + ' × ' + fmt(v.price);
+      li.append(a, b); lines.append(li);
+    });
+    count.textContent = n; count.hidden = n === 0;
+    empty.hidden = n > 0; foot.hidden = n === 0;
+    total.textContent = fmt(t); cartHelp.textContent = '';
+    document.querySelector('[data-cartbar]').hidden = n === 0;
+    document.querySelector('[data-bar-total]').textContent = n + ' шт. на ' + fmt(t);
+    document.querySelectorAll('.buy').forEach((box) => {
+      const v = cart.get(box.dataset.id);
+      box.querySelector('.bag').hidden = !!v;
+      box.querySelector('.step').hidden = !v;
+      if (v) box.querySelector('output').textContent = v.q;
+    });
+  };
+
+  document.querySelectorAll('.buy').forEach((box) => {
+    const { id, name } = box.dataset; const price = +box.dataset.price;
+    box.querySelector('.bag').addEventListener('click', () => {
+      cart.set(id, { name, price, q: 1 }); render();
+      box.querySelector('[data-d="1"]').focus();
+    });
+    box.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {
+      const v = cart.get(id); v.q += +b.dataset.d;
+      if (v.q <= 0) { cart.delete(id); render(); box.querySelector('.bag').focus(); } else render();
+    }));
+  });
+
+  const sheet = document.getElementById('cart');
+  document.querySelectorAll('[data-open-cart]').forEach((b) => b.addEventListener('click', () => sheet.showModal()));
+  sheet.querySelector('[data-close]').addEventListener('click', () => sheet.close());
+  sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
+  sheet.querySelector('[data-checkout]').addEventListener('click', () => { cartHelp.textContent = 'Это демо-сайт: заказ никуда не отправлен.'; });
+
+  const modeText = { here: ['В зале: принесём к столу, хлеб и вода бесплатно.', 'В зале: принесём к столу.'], away: ['С собой: соберём за десять минут, заберёте у окна во дворе.', 'С собой: заберёте у окна во дворе.'] };
+  const modes = [...document.querySelectorAll('[data-mode]')];
+  const setMode = (m) => {
+    modes.forEach((b) => { const on = b.dataset.mode === m; b.setAttribute('aria-checked', on); b.tabIndex = on ? 0 : -1; });
+    document.querySelector('[data-mode-note]').textContent = modeText[m][0];
+    document.querySelector('[data-sheet-mode]').textContent = modeText[m][1];
+  };
+  modes.forEach((b, i) => {
+    b.addEventListener('click', () => setMode(b.dataset.mode));
+    b.addEventListener('keydown', (e) => {
+      const d = ['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : ['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 0;
+      if (!d) return; e.preventDefault();
+      const nb = modes[(i + d + modes.length) % modes.length]; nb.focus(); setMode(nb.dataset.mode);
+    });
+  });
+
+  const chips = [...document.querySelectorAll('[data-chip]')];
+  const filter = (c) => {
+    chips.forEach((b) => b.setAttribute('aria-pressed', b.dataset.chip === c));
+    document.querySelectorAll('.dish').forEach((d) => { d.hidden = c !== 'all' && d.dataset.cat !== c; });
+  };
+  chips.forEach((b) => b.addEventListener('click', () => filter(b.dataset.chip)));
+  document.querySelectorAll('[data-filter]').forEach((a) => a.addEventListener('click', () => filter(a.dataset.filter)));
+
+  const form = document.querySelector('form[data-endpoint]');
+  const help = document.getElementById('book-help');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const req = [...form.querySelectorAll('input[required]')];
+    req.forEach((i) => i.toggleAttribute('aria-invalid', !i.value.trim()));
+    const bad = req.find((i) => !i.value.trim());
+    if (bad) { bad.setAttribute('aria-describedby', 'book-help'); help.textContent = 'Укажите имя и телефон, чтобы мы могли подтвердить бронь.'; bad.focus(); return; }
+    if (!form.querySelector('input[name="time"]:checked')) { help.textContent = 'Выберите время.'; return; }
+    help.textContent = 'Это демо-сайт: бронь никуда не отправлена.';
+  });
+  const phone = matchMedia('(max-width: 40rem)');
+  const cols = [...document.querySelectorAll('.foot__col')];
+  const syncCols = () => cols.forEach((d) => { d.open = !phone.matches; });
+  cols.forEach((d) => d.querySelector('summary').addEventListener('click', (e) => { if (!phone.matches) e.preventDefault(); }));
+  phone.addEventListener('change', syncCols); syncCols();
+  render();
+}
+</script>
+</body>
+</html>
